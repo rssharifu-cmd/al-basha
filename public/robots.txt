@@ -1,0 +1,4 @@
+# Robots policy for Al Basha Restaurant — Muruj Al Amir, Tabuk
+# Add Sitemap URL once public production domain is assigned.
+User-agent: *
+Allow: /

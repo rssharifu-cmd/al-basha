@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #fff8ef;
+  --bg-surface: #ffffff;
+  --bg-sand: #f4eadc;
+  --text-ink: #241b19;
+  --text-muted: #5c4e4a;
+  --brand-red: #c81414;
+  --brand-red-dark: #9e0f0f;
+  --brand-yellow: #facc15;
+  --brand-yellow-ink: #5a4200;
+  --border-hairline: rgba(36, 27, 25, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg-cream);
+  color: var(--text-ink);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: var(--bg-cream);
+  color: var(--text-ink);
+  font-family: 'Cairo', 'DM Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[dir='ltr'] body {
+  font-family: 'DM Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+}
+
+html[dir='rtl'] body {
+  font-family: 'Cairo', 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle custom scrollbar for horizontal category strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
